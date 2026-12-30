@@ -239,9 +239,11 @@ Confirm that all four views exist and return the expected columns and records.
 - Validate churn definitions against repeat-purchase behavior.
 
 ## Dataset
-<img width="1153" height="645" alt="Screenshot 2026-12-30 104830" src="https://github.com/user-attachments/assets/d75e3919-9c96-4594-b32f-4214dbbdb579" />
+
 <img width="1157" height="635" alt="Screenshot 2026-12-30 104930" src="https://github.com/user-attachments/assets/53639587-679b-4bee-8332-beb52aa5baf9" />
 
+
+<img width="1153" height="645" alt="Screenshot 2026-12-30 104830" src="https://github.com/user-attachments/assets/d75e3919-9c96-4594-b32f-4214dbbdb579" />
 
 **Brazilian E-Commerce (Olist) dataset.** This project uses five relational tables covering customers, orders, order items, products, and reviews.
 
